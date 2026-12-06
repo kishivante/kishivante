@@ -25,7 +25,7 @@
 #### Stats
 
 <p>
-  <img src="https://github-readme-stats.vercel.app/api?username=kishivante" height="182" />
+  [![kishivante's GitHub Stats](https://www.githubstats.tech/api/card?username=kishivante&theme=monokai&size=small&show_name=1&show_grade=1&show_stars=1&show_commits=1&show_prs=0&show_issues=0&show_contributed=0&show_year=1&show_top_repo=1&show_profile=0&show_top_percent=0&contrib_stars=1)](https://www.githubstats.tech)
 </p>
 
 
